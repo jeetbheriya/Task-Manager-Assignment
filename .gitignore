@@ -1,0 +1,19 @@
+# Project Files
+full_stack_assignment.pdf
+
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment variables
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backend & Frontend (in case they don't have their own or for redundancy)
+backend/node_modules/
+frontend/node_modules/
+frontend/build/
